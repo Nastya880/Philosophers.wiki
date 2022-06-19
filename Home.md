@@ -1,1 +1,1 @@
-Welcome to the Philosophers wiki!
+[Visualizer](https://nafuka11.github.io/philosophers-visualizer/)
