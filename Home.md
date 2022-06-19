@@ -1,1 +1,1 @@
-## ### [Visualizer](https://nafuka11.github.io/philosophers-visualizer/)
+ ## [Visualizer](https://nafuka11.github.io/philosophers-visualizer/)
